@@ -1,0 +1,88 @@
+{
+  "packages": {
+    "llc": {
+      "name": "LLC Formation",
+      "price": 12500
+    },
+    "ccorp": {
+      "name": "C-Corp Formation",
+      "price": 12500
+    },
+    "scorp": {
+      "name": "S-Corp Formation",
+      "price": 15000
+    },
+    "dba": {
+      "name": "DBA Filing",
+      "price": 5000
+    }
+  },
+  "addons": {
+    "taxid": {
+      "name": "State Tax ID",
+      "price": 10000
+    },
+    "publishing": {
+      "name": "LLC Publishing (quote required)",
+      "price": null
+    }
+  },
+  "publishingStates": [
+    "NY",
+    "AZ",
+    "NE"
+  ],
+  "stateFees": {
+    "AL": 20000,
+    "AK": 25000,
+    "AZ": 10000,
+    "AR": 5000,
+    "CA": 7000,
+    "CO": 5000,
+    "CT": 12000,
+    "DE": 9000,
+    "FL": 12500,
+    "GA": 10000,
+    "HI": 5000,
+    "ID": 10000,
+    "IL": 15000,
+    "IN": 9000,
+    "IA": 5000,
+    "KS": 16500,
+    "KY": 40000,
+    "LA": 10000,
+    "ME": 17500,
+    "MD": 10000,
+    "MA": 52000,
+    "MI": 5000,
+    "MN": 15500,
+    "MS": 5000,
+    "MO": 5000,
+    "MT": 7000,
+    "NE": 10000,
+    "NV": 42500,
+    "NH": 10000,
+    "NJ": 12500,
+    "NM": 5000,
+    "NY": 20000,
+    "NC": 12500,
+    "ND": 13500,
+    "OH": 9900,
+    "OK": 10000,
+    "OR": 10000,
+    "PA": 12500,
+    "RI": 15000,
+    "SC": 11000,
+    "SD": 15000,
+    "TN": 30000,
+    "TX": 30000,
+    "UT": 7000,
+    "VT": 12500,
+    "VA": 10000,
+    "WA": 20000,
+    "WV": 10000,
+    "WI": 13000,
+    "WY": 10000,
+    "DC": 22000
+  }
+}

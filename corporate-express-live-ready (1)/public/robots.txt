@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://corp-xpress.com/sitemap.xml
